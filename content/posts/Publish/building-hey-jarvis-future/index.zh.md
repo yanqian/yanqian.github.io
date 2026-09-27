@@ -22,6 +22,8 @@ topics:
 
 ---
 
+> **2026 年 9 月补记：** Meta 公布了 [Muse Charm](https://about.fb.com/news/2026/09/the-biggest-news-from-connect-2026/)，让个人 AI 拥有随身可用的语音硬件入口。这印证了本文的核心判断：AI 需要一个低摩擦、持续可用的独立入口。厂商先做自家专属硬件很自然；我相信，未来也会出现能接入多家 AI 产品与服务的厂商。
+
 在 [这个系列的第一篇](/zh/posts/publish/building-hey-jarvis/) 里，我写到 Hey Jarvis 来自一个很小的需求：我和老婆晚上睡觉前聊天，遇到想知道的问题时，希望不用拿起手机，直接问一句就能得到答案。
 
 后来我做出了 Pipeline、Realtime 和 Mac App，也处理了 [语音交互](/zh/posts/publish/building-hey-jarvis-voice-interaction/) 与 [Mac 产品化](/zh/posts/publish/building-hey-jarvis-mac-product/) 中的一系列问题。
